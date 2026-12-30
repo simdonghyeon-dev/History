@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>별별문제집 · 한국사</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./questions.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">史</span>
+        <span>한국사</span>
+      </div>
+      <nav aria-label="학습 메뉴">
+        <a class="menu-item" href="./index.html" aria-current="page">
+          <span class="menu-icon" aria-hidden="true"></span>
+          별별문제집
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="content">
+        <header class="page-header">
+          <h1>별별문제집</h1>
+          <div class="lesson-tabs" id="lesson-tabs" role="tablist" aria-label="강 선택"></div>
+        </header>
+
+        <section id="lesson-panel" role="tabpanel" aria-labelledby="lesson-tab-2">
+          <div class="lesson-header">
+            <h2 id="lesson-title"></h2>
+            <span id="position"></span>
+          </div>
+          <progress id="question-progress" aria-label="현재 문제 위치"></progress>
+
+          <div class="question-card">
+            <h3 id="question-title" tabindex="-1"></h3>
+            <p id="question-text"></p>
+            <p id="question-help">빈칸을 누르면 정답이 보여요.</p>
+          </div>
+
+          <div class="controls">
+            <button class="control secondary" id="previous" type="button">
+              <span class="arrow arrow-left" aria-hidden="true"></span>
+              <span id="previous-label">이전</span>
+            </button>
+            <button class="control primary" id="next" type="button">
+              <span id="next-label">다음</span>
+              <span class="arrow" aria-hidden="true"></span>
+            </button>
+          </div>
+        </section>
+        <noscript>문제를 풀려면 브라우저에서 JavaScript를 켜 주세요.</noscript>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
